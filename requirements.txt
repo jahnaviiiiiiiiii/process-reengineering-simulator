@@ -1,0 +1,6 @@
+streamlit
+pandas
+matplotlib
+pillow
+openpyxl
+numpy
